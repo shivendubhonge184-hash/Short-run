@@ -14,11 +14,8 @@
 https://docs.google.com/document/d/1B0hlz_gsxVi84mp7iRs-DP0dbG1v9hYv/edit?usp=drive_link&ouid=117741606520535539119&rtpof=true&sd=true
 
 
-## Overview
 
-The Placement Preparation Portal is a web-based platform designed to help students prepare effectively for campus placements. The system provides aptitude practice, interview experience sharing, progress tracking, and placement-related resources through a centralized platform.
 
-The project aims to improve placement readiness by helping students identify their strengths and weaknesses, track their preparation progress, and learn from the experiences of peers.
 
 ---
 
