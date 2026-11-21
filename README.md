@@ -47,15 +47,7 @@ Students preparing for placements often rely on multiple websites and resources 
 - Community Discussion
 - Profile Management
 
-### Admin Module
 
-- Admin Login
-- Manage Students
-- Manage Aptitude Questions
-- Manage Coding Questions
-- Upload Study Materials
-- Manage Discussions
-- Dashboard
 
 ## Features
 
