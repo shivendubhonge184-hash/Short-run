@@ -221,9 +221,7 @@ B.Tech Computer Science & Engineering (Cyber Security & Forensics)
 
 MIT Art, Design and Technology University, Pune
 
-## Support
 
-For suggestions or queries, feel free to create an issue or contact the project maintainer through GitHub.
 
 ## License
 
